@@ -7,16 +7,20 @@ Here are the backend routes:
 ```
 /api/login
 ```
-- username=<username>
-- token=<token>
+- username=**username**
+- token=**token**
 
-`Method: Post
-`/api/logout`
+## Method: Post
+```
+/api/logout
+```
 
-`Method: Post
-`/api/checkin
-`Requires session cookie.
-`task_id=<task_id>`
+## Method: Post
+```
+/api/checkin
+```
+- Requires session cookie.
+- task_id=\<task_id\>
 
 `Method: Get`
 `/api/tasks
