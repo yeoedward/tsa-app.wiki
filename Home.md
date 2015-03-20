@@ -1,12 +1,14 @@
-Welcome to the tsa-app wiki!
+#Welcome to the tsa-app wiki!
 
 Here are the backend routes:
 
-Method: Post
+## Method: Post
 
-`/api/login
-`username=<username>
-`token=<token>`
+```
+/api/login
+```
+- username=<username>
+- token=<token>
 
 `Method: Post
 `/api/logout`
