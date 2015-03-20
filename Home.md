@@ -2,11 +2,7 @@
 
 Here are the backend routes:
 
-## Method: Post
-
-```
-/api/login
-```
+## Method: Post ```/api/login```
 - username=**username**
 - token=**token**
 
