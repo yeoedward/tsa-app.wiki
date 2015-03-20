@@ -39,6 +39,6 @@ Here are the backend routes:
 ## Method: Get
 ```
 /api/buddies
-``
+```
 - Requires session cookie.
 - Returns json of buddies and number of tasks completed ..etc.
