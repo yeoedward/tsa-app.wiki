@@ -1,8 +1,11 @@
 #Welcome to the tsa-app wiki!
 
 To run server:
+
 1) Install node dependencies. Use npm install in the src/ directory.
+
 2) Run server using node server.js.
+
 3) To change port, modify config/config.json.
 
 Here are the backend routes:
