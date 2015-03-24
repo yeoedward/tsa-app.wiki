@@ -11,8 +11,8 @@ To run server:
 Here are the backend routes:
 
 ## Method: Post ```/api/login```
-- username=**username**
-- token=**token**
+- userID=**username**
+- AccessToken=**token**
 
 ## Method: Post ```/api/logout```
 
