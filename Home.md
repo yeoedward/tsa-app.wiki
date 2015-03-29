@@ -2,11 +2,11 @@
 
 To run server:
 
-1) Install node dependencies. Use npm install in the src/ directory.
+- Install node dependencies. Use npm install in the src/ directory. ```npm install .```
 
-2) Run server using node server.js.
+- Run server using node server.js.
 
-3) To change port, modify config/config.json.
+- To change port, modify config/config.json.
 
 Here are the backend routes:
 
