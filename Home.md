@@ -22,7 +22,7 @@ Here are the backend routes:
 
 ## Method: Get ```/api/tasks```
 - Requires session cookie.
-- Returns all possible tasks (with different statuses depending on user).`
+- Returns all possible tasks (with different statuses depending on user).
 
 ## Method: Get ```/api/completed```
 - Requires session cookie.
@@ -31,3 +31,7 @@ Here are the backend routes:
 ## Method: Get ```/api/buddies```
 - Requires session cookie.
 - Returns json of buddies and number of tasks completed ..etc.
+
+## Method: Get ```/api/my_buddy```
+- Requires session cookie.
+- Returns json of my buddy info.
