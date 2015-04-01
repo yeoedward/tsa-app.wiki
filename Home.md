@@ -35,3 +35,7 @@ Here are the backend routes:
 ## Method: Get ```/api/my_buddy```
 - Requires session cookie.
 - Returns json of my buddy info.
+
+
+# Note
+- if the user doesn't have a connected buddy (setup in backend), then most of the APIs should return error nicely
